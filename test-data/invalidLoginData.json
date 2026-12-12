@@ -1,0 +1,12 @@
+[
+  {
+    "username": "tomsmith",
+    "password": "WrongPassword123",
+    "expectedMessage": "Your password is invalid!"
+  },
+  {
+    "username": "wronguser",
+    "password": "SuperSecretPassword!",
+    "expectedMessage": "Your username is invalid!"
+  }
+]

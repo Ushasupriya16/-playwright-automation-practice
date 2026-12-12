@@ -9,10 +9,4 @@ await expect(page.locator("#finish")).toBeVisible({timeout: 10000});
 await expect(page.locator("#finish")).toContainText("Hello World!");
 
 
-
-
-
-
-
-
 });

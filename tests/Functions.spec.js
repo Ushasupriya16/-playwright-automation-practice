@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-function calculatePassedTests(passedTests , newPasses ){
+function calculatePassedTests(passedTests , newPasses){
     return passedTests + newPasses;
 
 }
